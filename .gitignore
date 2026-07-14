@@ -1,0 +1,11 @@
+# PDF 比赛通知（大文件，不入库）
+*.pdf
+
+# 旧版工作区（已迁移到 agents/）
+提示词工程/
+知识库/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
